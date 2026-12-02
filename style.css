@@ -1,0 +1,153 @@
+header{
+    background-color:rgb(244, 208, 154);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 60px;
+    padding-right: 60px;
+    border-radius: 13px;
+}
+article{
+    display: flex;
+    flex-direction: column;
+    padding-left: 80px;
+    padding-right: 80px;
+    align-items: center;
+
+}
+.Första{
+    padding-top: 10px;
+    border-radius: 25px;
+    margin-left: 340px;
+}
+body{
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 15px;
+    color: #24180f;
+    font-family: Georgia, 'Times New Roman', serif;
+
+}
+main{
+    display: grid;
+    grid-template-columns: 1.3fr 1.4fr 1fr;
+    gap: 35px;
+    align-items: start;
+    padding-top: 30px;
+
+}
+article p {
+    font-weight: 600;         
+    font-size: 18px;
+    line-height: 1.6;
+    padding-right: 50px;
+}
+.info-bar{
+    display: flex;          
+    background-color: #f3d5a5;
+    padding:10px 40px;
+    border-radius: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+}
+.info-bar p {
+    margin: 0;
+    font-size: 15px;
+    white-space: nowrap;
+    padding-right: 30px;
+    padding-left: 32px;
+}
+
+.ingredienser-section {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.ingredienser-lista li{
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.bild1 img {
+    width: 100%;
+    border-radius: 15px;
+    height: 300px;
+
+}
+.shopping {
+    background-color: #ffecd7;
+    border: 1px solid #ebcba8;
+    border-radius: 15px;
+    padding: 20px 15px;
+    text-align: center;
+}
+
+.shopping h2 {
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+.shopping ul {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.shopping li {
+    margin-bottom: 25px;
+}
+
+.shopping a {
+    display: block;
+    text-decoration: none;
+    color: #24180f;
+    background-color: #f9d49e;
+    padding: 14px;
+    border-radius: 25px;
+    font-size: 17px;
+}
+
+.shopping a:hover {
+    background-color: #efbd7c;
+}
+.instruktioner-text ol {
+    padding-left: 25px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.instruktioner-text li {
+    padding-left: 8px;
+    margin-bottom: 10px;
+}
+.instruktioner{
+    background-color: #ffecd7;
+    border-radius: 15px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 15px;
+}
+.instruktioner.bild{
+    width: 100%;
+}
+.instruktioner.bild img{
+    width: 400px;
+    height: 280px;
+    border-radius: 25px;
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    background-color: #f2d3ab;
+    border-radius: 15px;
+}
+
+    
